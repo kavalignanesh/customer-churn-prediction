@@ -1,0 +1,35 @@
+{
+    "dataset": "IBM Telco Customer Churn",
+    "selected_model": "Random Forest",
+    "target": "Churn",
+    "random_state": 42,
+    "test_size": 0.2,
+    "features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "best_parameters": {
+        "classifier__max_depth": 16,
+        "classifier__max_features": "log2",
+        "classifier__min_samples_leaf": 7,
+        "classifier__min_samples_split": 4,
+        "classifier__n_estimators": 254
+    }
+}
