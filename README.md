@@ -44,7 +44,9 @@ Random Forest was selected as the final application model.
 | Churn Recall | 78% |
 | Churn F1-score | 63% |
 
-The model achieved 78% recall for the churn class, indicating its ability to identify a substantial proportion of customers who churned in the test set.
+The model achieved 78% recall for the churn class, indicating its ability to identify a substantial proportion of customers who churned in the test set. These scores describe the held-out evaluation data and do not guarantee future results.
+
+In the application, estimated probabilities below 35% are labelled low risk, 35% to below 65% medium risk, and 65% or higher high risk. These display bands are separate from the classifier's predicted churn outcome.
 
 ## Key Churn Insights
 
