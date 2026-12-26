@@ -177,8 +177,9 @@ def churn_rate_by(frame: pd.DataFrame, column: str) -> pd.DataFrame:
 def get_positive_class_probability(estimator, features: pd.DataFrame) -> float:
     probabilities = estimator.predict_proba(features)[0]
     classes = list(getattr(estimator, "classes_", [0, 1]))
-    positive_index = classes.index(1) if 1 in classes else len(probabilities) - 1
-    return float(probabilities[positive_index])
+    if 1 not in classes:
+        return 0.0
+    return float(probabilities[classes.index(1)])
 
 
 def risk_from_probability(probability: float) -> str:
